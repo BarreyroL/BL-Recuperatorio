@@ -33,3 +33,9 @@ CREATE TABLE lb_scores (
   updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,  -- Última actualización
   FOREIGN KEY (user_id) REFERENCES lb_users(id) ON DELETE CASCADE  -- Referencia al usuario
 );
+
+INSERT INTO `lb_users` (`id`, `username`, `password_hash`, `created_at`) VALUES
+(1, 'luciano', '', '2025-11-25 21:28:29');
+
+INSERT INTO `lb_scores` (`id`, `user_id`, `wins`, `losses`, `draws`, `updated_at`) VALUES
+(2, 1, 6, 1, 7, '2025-11-25 21:35:33');
