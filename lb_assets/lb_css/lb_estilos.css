@@ -1,0 +1,57 @@
+body {
+    background: #f3f3f3;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.lb_header {
+    background: #1e88e5;
+    padding: 15px;
+    text-align: center;
+    color: white;
+}
+
+.lb_contenedor {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.lb_tablero, .lb_puntaje {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0px 0px 10px #ccc;
+}
+
+.lb_opciones {
+    display: flex;
+    justify-content: space-around;
+}
+
+.lb_opcion {
+    width: 120px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.lb_opcion:hover {
+    transform: scale(1.15);
+}
+
+.lb_resultado {
+    margin-top: 20px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.lb_win { color: green; }
+.lb_lose { color: red; }
+.lb_draw { color: gray; }
+
+.lb_puntaje p {
+    font-size: 18px;
+    font-weight: bold;
+}
